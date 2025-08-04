@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="msvalidate.01" content="649552A7F8FC8C674CD07172F20F2D02" />
+    <meta name="google-site-verification" content="lU6MgVAmLQXn6EdigLoRQJ7jv9PkygMrLRQtjbuk5xQ" />
+    <title>Sling TV Cancel Subscription | How to Cancel Sling Service</title>
+    <link rel="icon" href="https://www.sling.com/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #EC5B24; /* Official Sling TV orange/red */
+            --primary-light: #FFEBE5;
+            --primary-dark: #C44A1D;
+            --secondary: #2D2D2D;
+            --light: #666666;
+            --lighter: #F8F8F8;
+            --white: #FFFFFF;
+            --black: #000000;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        
+        body {
+            background-color: var(--white);
+            color: var(--secondary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        
+        header {
+            background: #00B5EB;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 10px 30px rgba(236, 91, 36, 0.2);
+        }
+        
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        
+        .sling-logo {
+            height: 50px;
+            width: auto;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .cancel-btn-container {
+            margin: 40px 0;
+        }
+        
+        .cancel-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px 50px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(236, 91, 36, 0.3);
+        }
+        
+        .cancel-btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(236, 91, 36, 0.4);
+        }
+        
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto 60px;
+            text-align: center;
+        }
+        
+        .content-section h2 {
+            color: var(--primary);
+            margin-bottom: 25px;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+        
+        .content-section p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--secondary);
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 60px 0;
+        }
+        
+        .step-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px;
+            width: 280px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eee;
+        }
+        
+        .step-number {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .step-card h3 {
+            margin-bottom: 15px;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        
+        .step-card p {
+            color: var(--light);
+            font-size: 1rem;
+        }
+        
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+            background: var(--lighter);
+            padding: 40px;
+            border-radius: 12px;
+        }
+        
+        .faq-item {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-item h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .faq-item p {
+            color: var(--light);
+            line-height: 1.6;
+        }
+        
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-light);
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            color: #BDBDBD;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .cancel-btn {
+                padding: 14px 40px;
+                font-size: 1.1rem;
+            }
+            
+            .content-section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .faq-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="https://planetdish.com/wp-content/uploads/2021/12/Sling-TV-Logo.png" alt="Sling TV Logo" class="sling-logo">
+            </div>
+            <h1>Cancel Your Sling TV Subscription</h1>
+            <p class="subtitle">Follow these steps to cancel your Sling TV service at any time</p>
+        <div class="cancel-btn-container">
+                <a href="https://howtocancelslingtv.com/" class="cancel-btn">Cancel Sling Subscription</a>
+            </div>
+        </header>
+    </header>
+    
+    <div class="container">
+        <div class="main-content">
+            
+            
+            <div class="content-section">
+                <h2>How to Cancel Sling TV</h2>
+                <p>You can cancel your Sling TV subscription anytime online. There are no contracts or cancellation fees. Your service will continue until the end of your current billing period.</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Sign In to Your Account</h3>
+                    <p>Go to Sling.com and log in using your email and password</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Navigate to Subscription</h3>
+                    <p>Click on "My Account" then select "Subscription"</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Cancel Service</h3>
+                    <p>Click "Cancel Subscription" and follow the prompts</p>
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <h2>After Cancellation</h2>
+                <p>You'll retain access to Sling TV until the end of your current billing cycle. You won't be charged again unless you choose to reactivate your service.</p>
+            </div>
+            
+            <div class="faq-section">
+                <h2 style="text-align: center; margin-bottom: 30px;">Cancellation FAQs</h2>
+                
+                <div class="faq-item">
+                    <h3>Will I get a refund if I cancel?</h3>
+                    <p>Sling TV doesn't offer prorated refunds. You'll maintain full access until your current billing period ends.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I pause my subscription instead?</h3>
+                    <p>Yes, Sling offers a "Seasonal Suspension" option that lets you pause service for 1-3 months while keeping your account active.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What happens to my DVR recordings?</h3>
+                    <p>Your Cloud DVR recordings will be saved for 30 days after cancellation. After that period, they will be permanently deleted.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How do I reactivate my account?</h3>
+                    <p>Simply sign back in to your account and select a subscription plan. All your preferences and settings will be restored.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://www.sling.com">Sling TV Home</a>
+                <a href="https://www.sling.com/service">Channel Packages</a>
+                <a href="https://www.sling.com/devices">Supported Devices</a>
+                <a href="https://www.sling.com/help">Help Center</a>
+                <a href="https://www.sling.com/account">My Account</a>
+            </div>
+            <div class="copyright">
+                © 2024 Sling TV L.L.C. All rights reserved. Sling is a registered trademark of Sling TV L.L.C.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
